@@ -43,9 +43,9 @@ while True :
                     if num % i == 0 :
                         is_prime = False
                         break 
-                    if is_prime:
-                        print(num, end=" ")
-                    print( )
+                if is_prime:
+                    print(num, end=" ")
+            print( )
     elif choice == 5:
                     print("exiting the program. Thank you ")
                     break 
